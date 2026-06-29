@@ -1,0 +1,1 @@
+new Chart(document.getElementById('scurve'),{type:'line',data:{labels:['W1','W2','W3','W4'],datasets:[{label:'Planned',data:[10,30,60,100]},{label:'Actual',data:[8,25,50,80]}]}});

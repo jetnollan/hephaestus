@@ -1,0 +1,1 @@
+body{margin:0;font-family:Arial;display:flex}aside{width:220px;background:#333;color:#fff;padding:15px;height:100vh}ul{list-style:none;padding:0}li{padding:8px 0}main{flex:1;padding:20px}.cards{display:flex;gap:10px}.card{background:#f0f0f0;padding:15px;border-radius:8px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:8px}
